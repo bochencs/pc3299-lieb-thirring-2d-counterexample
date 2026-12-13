@@ -1,0 +1,7 @@
+gamma = 5827/5000
+BZ mean lower (units 10^-12): 615287179546
+cell mean upper (units 10^-12): 367277232403
+ratio / L_cl lower (units 10^-12): 1000006332742
+Radial integral lower (units 10^-12): 4330830766763
+L_one < L_cl < L_periodic_witness at gamma = 5827/5000
+PASS
